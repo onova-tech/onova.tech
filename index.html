@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Onova Tech</title>
+  <meta name="description" content="Onova Tech makes Android apps that keep working offline: PolyTools and Offline Translator.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/bricolage-grotesque-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script>
+    // The page's language before it is drawn: the visitor's last choice, else the browser's language.
+    (function () {
+      var chosen = null;
+      try { chosen = localStorage.getItem("lang"); } catch (e) {}
+      var lang = chosen || ((navigator.language || "").toLowerCase().indexOf("pt") === 0 ? "pt" : "en");
+      document.documentElement.dataset.lang = lang;
+      document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+    })();
+  </script>
+</head>
+<body>
+<header class="top wrap">
+  <a class="brand" href="/">
+    <svg class="logo" viewBox="0 0 288 288" aria-hidden="true">
+      <path class="logo-arcs" d="M85.75 12.31A144 144 0 0 0 85.75 275.69L85.75 256.29A126.5 126.5 0 0 1 85.75 31.71ZM202.25 12.31A144 144 0 0 1 202.25 275.69L202.25 256.29A126.5 126.5 0 0 0 202.25 31.71Z"/>
+      <path class="logo-n" d="M100 214 L100 99 L120 99 L124 112 C133 102 143 97 156 97 C184 97 197 113 197 143 L197 214 L173 214 L173 145 C173 127 166 118 151 118 C134 118 124 131 124 150 L124 214Z"/>
+    </svg>
+    <span>Onova Tech</span>
+  </a>
+  <div class="langs" role="group" aria-label="Language / Idioma">
+    <button type="button" data-set-lang="en" lang="en">English</button>
+    <button type="button" data-set-lang="pt" lang="pt-BR">Português</button>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <svg class="arc" viewBox="0 0 60 184" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M59.33 0.65A100 100 0 0 0 59.33 183.35" vector-effect="non-scaling-stroke"/>
+    </svg>
+    <div class="hero-text">
+      <h1 id="hero-title">
+        <span data-l="en" lang="en">Android apps that keep working offline.</span>
+        <span data-l="pt" lang="pt-BR">Apps Android que funcionam sem internet.</span>
+      </h1>
+      <p class="lede">
+        <span data-l="en" lang="en">Onova Tech is a small studio in Brazil. We make useful apps that ask for no account and
+          keep what you do on your phone.</span>
+        <span data-l="pt" lang="pt-BR">A Onova Tech é um pequeno estúdio no Brasil. Fazemos apps úteis que não pedem conta e
+          guardam no seu celular o que você faz neles.</span>
+      </p>
+    </div>
+    <svg class="arc" viewBox="0 0 60 184" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0.67 0.65A100 100 0 0 1 0.67 183.35" vector-effect="non-scaling-stroke"/>
+    </svg>
+  </section>
+
+  <section class="section wrap" aria-labelledby="apps-title">
+    <h2 id="apps-title"><span data-l="en" lang="en">Our apps</span><span data-l="pt" lang="pt-BR">Nossos apps</span></h2>
+    <div class="section-body">
+      <article class="app">
+        <img class="app-icon" src="/img/polytools.svg" alt="" width="96" height="96">
+        <div>
+          <h3>PolyTools</h3>
+          <p>
+            <span data-l="en" lang="en">A toolbox for your phone with more than 40 tools: calculators and converters, a bubble
+              level and a compass, a sound meter, a QR scanner, a notepad, a debts tracker and many more. They work
+              offline, in 11 languages.</span>
+            <span data-l="pt" lang="pt-BR">Uma caixa de ferramentas no celular, com mais de 40 ferramentas: calculadoras e
+              conversores, nível de bolha e bússola, medidor de som, leitor de QR, bloco de notas, controle de dívidas e
+              muito mais. Funcionam sem internet, em 11 idiomas.</span>
+          </p>
+          <p class="app-status">
+            <span data-l="en" lang="en">Coming soon to Google Play</span>
+            <span data-l="pt" lang="pt-BR">Em breve no Google Play</span>
+          </p>
+          <ul class="app-links">
+            <li>
+              <a data-l="en" lang="en" href="https://privacy.onova.tech/polytools/">Privacy policy</a>
+              <a data-l="pt" lang="pt-BR" href="https://privacy.onova.tech/polytools/pt-br/">Política de privacidade</a>
+            </li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="app">
+        <img class="app-icon" src="/img/offline-translator.svg" alt="" width="96" height="96">
+        <div>
+          <h3>Offline Translator</h3>
+          <p>
+            <span data-l="en" lang="en">A free translator that works without the internet once you download a language:
+              54 languages, speech heard and read aloud on the phone itself, no ads and no account. Its source code is
+              open, under the GPL-3.0 licence.</span>
+            <span data-l="pt" lang="pt-BR">Um tradutor gratuito que funciona sem internet depois que você baixa o idioma:
+              54 idiomas, fala ouvida e lida no próprio celular, sem anúncios e sem conta. O código é aberto, sob a
+              licença GPL-3.0.</span>
+          </p>
+          <p class="app-status">
+            <span data-l="en" lang="en">Coming soon to Google Play</span>
+            <span data-l="pt" lang="pt-BR">Em breve no Google Play</span>
+          </p>
+          <ul class="app-links">
+            <li>
+              <a href="https://github.com/onova-tech/offline-translator">
+                <span data-l="en" lang="en">Source code on GitHub</span>
+                <span data-l="pt" lang="pt-BR">Código-fonte no GitHub</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section wrap" aria-labelledby="contact-title">
+    <h2 id="contact-title"><span data-l="en" lang="en">Contact</span><span data-l="pt" lang="pt-BR">Contato</span></h2>
+    <div class="section-body contact">
+      <p>
+        <span data-l="en" lang="en">Questions, ideas or a problem with one of our apps? Write to</span>
+        <span data-l="pt" lang="pt-BR">Dúvidas, ideias ou algum problema com nossos apps? Escreva para</span>
+        <a class="mail" href="mailto:developer@onova.tech">developer@onova.tech</a>
+      </p>
+      <p>
+        <span data-l="en" lang="en">Our open source code is on</span>
+        <span data-l="pt" lang="pt-BR">Nosso código aberto está no</span>
+        <a href="https://github.com/onova-tech">GitHub</a>.
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="bottom wrap">
+  <p>© 2026 Onova Tech</p>
+  <p>
+    <a href="https://privacy.onova.tech/">
+      <span data-l="en" lang="en">Privacy policies</span>
+      <span data-l="pt" lang="pt-BR">Políticas de privacidade</span>
+    </a>
+  </p>
+</footer>
+
+<script>
+  // The two language buttons: the pressed one is the page's language, remembered for the next visit.
+  (function () {
+    var root = document.documentElement;
+    var buttons = document.querySelectorAll("[data-set-lang]");
+    function show(lang) {
+      root.dataset.lang = lang;
+      root.lang = lang === "pt" ? "pt-BR" : "en";
+      buttons.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.setLang === lang)); });
+    }
+    buttons.forEach(function (b) {
+      b.addEventListener("click", function () {
+        try { localStorage.setItem("lang", b.dataset.setLang); } catch (e) {}
+        show(b.dataset.setLang);
+      });
+    });
+    show(root.dataset.lang);
+  })();
+</script>
+</body>
+</html>

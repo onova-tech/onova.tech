@@ -5,6 +5,9 @@ Onova Tech's website: one page about the studio and its apps, served by GitHub P
 - `index.html` and `style.css`: the page, in English, Portuguese and Spanish (the visitor's browser picks; the buttons
   switch).
   It loads nothing from third parties: the font is served from `fonts/`.
+  The page links `/style.css?v=<first 8 characters of its SHA-1>`: GitHub Pages lets browsers keep it for 10 minutes,
+  so after changing the stylesheet, update that number (`sha1sum style.css`), or visitors see the new page with the old
+  style.
 - `app-ads.txt`: the AdMob sellers line, at the root of the developer website named on Google Play.
 - `img/`: the apps' launcher icons, drawn from each app's adaptive icon.
 - `fonts/`: Bricolage Grotesque (latin subset, variable weight), under the SIL Open Font License (`fonts/OFL.txt`).

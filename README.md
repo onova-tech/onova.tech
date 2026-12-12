@@ -2,7 +2,8 @@
 
 Onova Tech's website: one page about the studio and its apps, served by GitHub Pages at https://onova.tech.
 
-- `index.html` and `style.css`: the page, in English and Portuguese (the visitor's browser picks; the buttons switch).
+- `index.html` and `style.css`: the page, in English, Portuguese and Spanish (the visitor's browser picks; the buttons
+  switch).
   It loads nothing from third parties: the font is served from `fonts/`.
 - `app-ads.txt`: the AdMob sellers line, at the root of the developer website named on Google Play.
 - `img/`: the apps' launcher icons, drawn from each app's adaptive icon.

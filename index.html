@@ -16,9 +16,10 @@
     (function () {
       var chosen = null;
       try { chosen = localStorage.getItem("lang"); } catch (e) {}
-      var lang = chosen || ((navigator.language || "").toLowerCase().indexOf("pt") === 0 ? "pt" : "en");
+      var browser = (navigator.language || "").toLowerCase().slice(0, 2);
+      var lang = chosen || (browser === "pt" || browser === "es" ? browser : "en");
       document.documentElement.dataset.lang = lang;
-      document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+      document.documentElement.lang = lang === "pt" ? "pt-BR" : lang;
     })();
   </script>
 </head>
@@ -34,6 +35,7 @@
   <div class="langs" role="group" aria-label="Language / Idioma">
     <button type="button" data-set-lang="en" lang="en">English</button>
     <button type="button" data-set-lang="pt" lang="pt-BR">Português</button>
+    <button type="button" data-set-lang="es" lang="es">Español</button>
   </div>
 </header>
 
@@ -46,12 +48,15 @@
       <h1 id="hero-title">
         <span data-l="en" lang="en">Android apps that keep working offline.</span>
         <span data-l="pt" lang="pt-BR">Apps Android que funcionam sem internet.</span>
+        <span data-l="es" lang="es">Apps para Android que funcionan sin internet.</span>
       </h1>
       <p class="lede">
         <span data-l="en" lang="en">Onova Tech is a small studio in Brazil. We make useful apps that ask for no account and
           keep what you do on your phone.</span>
         <span data-l="pt" lang="pt-BR">A Onova Tech é um pequeno estúdio no Brasil. Fazemos apps úteis que não pedem conta e
           guardam no seu celular o que você faz neles.</span>
+        <span data-l="es" lang="es">Onova Tech es un pequeño estudio en Brasil. Hacemos apps útiles que no piden cuenta y
+          guardan en tu teléfono lo que haces en ellas.</span>
       </p>
     </div>
     <svg class="arc" viewBox="0 0 60 184" preserveAspectRatio="none" aria-hidden="true">
@@ -60,7 +65,7 @@
   </section>
 
   <section class="section wrap" aria-labelledby="apps-title">
-    <h2 id="apps-title"><span data-l="en" lang="en">Our apps</span><span data-l="pt" lang="pt-BR">Nossos apps</span></h2>
+    <h2 id="apps-title"><span data-l="en" lang="en">Our apps</span><span data-l="pt" lang="pt-BR">Nossos apps</span><span data-l="es" lang="es">Nuestras apps</span></h2>
     <div class="section-body">
       <article class="app">
         <img class="app-icon" src="/img/polytools.svg" alt="" width="96" height="96">
@@ -73,15 +78,20 @@
             <span data-l="pt" lang="pt-BR">Uma caixa de ferramentas no celular, com mais de 40 ferramentas: calculadoras e
               conversores, nível de bolha e bússola, medidor de som, leitor de QR, bloco de notas, controle de dívidas e
               muito mais. Funcionam sem internet, em 11 idiomas.</span>
+            <span data-l="es" lang="es">Una caja de herramientas para tu teléfono con más de 40 herramientas: calculadoras y
+              conversores, un nivel de burbuja y una brújula, un medidor de sonido, un lector de QR, un bloc de notas,
+              un control de deudas y muchas más. Funcionan sin internet, en 11 idiomas.</span>
           </p>
           <p class="app-status">
             <span data-l="en" lang="en">Coming soon to Google Play</span>
             <span data-l="pt" lang="pt-BR">Em breve no Google Play</span>
+            <span data-l="es" lang="es">Próximamente en Google Play</span>
           </p>
           <ul class="app-links">
             <li>
               <a data-l="en" lang="en" href="https://privacy.onova.tech/polytools/">Privacy policy</a>
               <a data-l="pt" lang="pt-BR" href="https://privacy.onova.tech/polytools/pt-br/">Política de privacidade</a>
+              <a data-l="es" lang="es" href="https://privacy.onova.tech/polytools/es/">Política de privacidad</a>
             </li>
           </ul>
         </div>
@@ -98,16 +108,21 @@
             <span data-l="pt" lang="pt-BR">Um tradutor gratuito que funciona sem internet depois que você baixa o idioma:
               54 idiomas, fala ouvida e lida no próprio celular, sem anúncios e sem conta. O código é aberto, sob a
               licença GPL-3.0.</span>
+            <span data-l="es" lang="es">Un traductor gratuito que funciona sin internet una vez que descargas un idioma: 54
+              idiomas, voz escuchada y leída en el propio teléfono, sin anuncios y sin cuenta. Su código es abierto,
+              bajo la licencia GPL-3.0.</span>
           </p>
           <p class="app-status">
             <span data-l="en" lang="en">Coming soon to Google Play</span>
             <span data-l="pt" lang="pt-BR">Em breve no Google Play</span>
+            <span data-l="es" lang="es">Próximamente en Google Play</span>
           </p>
           <ul class="app-links">
             <li>
               <a href="https://github.com/onova-tech/offline-translator">
                 <span data-l="en" lang="en">Source code on GitHub</span>
                 <span data-l="pt" lang="pt-BR">Código-fonte no GitHub</span>
+                <span data-l="es" lang="es">Código fuente en GitHub</span>
               </a>
             </li>
           </ul>
@@ -117,16 +132,18 @@
   </section>
 
   <section class="section wrap" aria-labelledby="contact-title">
-    <h2 id="contact-title"><span data-l="en" lang="en">Contact</span><span data-l="pt" lang="pt-BR">Contato</span></h2>
+    <h2 id="contact-title"><span data-l="en" lang="en">Contact</span><span data-l="pt" lang="pt-BR">Contato</span><span data-l="es" lang="es">Contacto</span></h2>
     <div class="section-body contact">
       <p>
         <span data-l="en" lang="en">Questions, ideas or a problem with one of our apps? Write to</span>
         <span data-l="pt" lang="pt-BR">Dúvidas, ideias ou algum problema com nossos apps? Escreva para</span>
+        <span data-l="es" lang="es">¿Preguntas, ideas o un problema con alguna de nuestras apps? Escribe a</span>
         <a class="mail" href="mailto:developer@onova.tech">developer@onova.tech</a>
       </p>
       <p>
         <span data-l="en" lang="en">Our open source code is on</span>
         <span data-l="pt" lang="pt-BR">Nosso código aberto está no</span>
+        <span data-l="es" lang="es">Nuestro código abierto está en</span>
         <a href="https://github.com/onova-tech">GitHub</a>.
       </p>
     </div>
@@ -139,6 +156,7 @@
     <a href="https://privacy.onova.tech/">
       <span data-l="en" lang="en">Privacy policies</span>
       <span data-l="pt" lang="pt-BR">Políticas de privacidade</span>
+      <span data-l="es" lang="es">Políticas de privacidad</span>
     </a>
   </p>
 </footer>
@@ -150,7 +168,7 @@
     var buttons = document.querySelectorAll("[data-set-lang]");
     function show(lang) {
       root.dataset.lang = lang;
-      root.lang = lang === "pt" ? "pt-BR" : "en";
+      root.lang = lang === "pt" ? "pt-BR" : lang;
       buttons.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.setLang === lang)); });
     }
     buttons.forEach(function (b) {

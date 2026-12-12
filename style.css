@@ -33,8 +33,9 @@
 }
 
 /* One language at a time; without the script the page stays in English. */
-:root[data-lang="en"] [data-l="pt"],
-:root[data-lang="pt"] [data-l="en"] {
+:root:not([data-lang="en"]) [data-l="en"],
+:root:not([data-lang="pt"]) [data-l="pt"],
+:root:not([data-lang="es"]) [data-l="es"] {
   display: none;
 }
 
@@ -76,6 +77,7 @@ a:hover {
 
 .top {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
@@ -109,7 +111,9 @@ a:hover {
 
 .langs {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.25rem;
+  margin-inline: -0.45rem;
 }
 
 .langs button {

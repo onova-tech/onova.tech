@@ -1,5 +1,5 @@
-/* Onova Tech: one page, nothing loaded from third parties. The colours are the logo's: its navy parentheses and its
-   maroon n. The hero draws the parentheses large around the page's one sentence, as the logo holds its n. */
+/* Onova Tech: one page, nothing loaded from third parties. The colours are the apps' sky blue; the logo keeps its own
+   navy and maroon. The hero draws the parentheses large around the page's one sentence, as the logo holds its n. */
 
 @font-face {
   font-family: "Bricolage Grotesque";
@@ -11,24 +11,28 @@
 
 :root {
   color-scheme: light dark;
-  --paper: #fafafd;
-  --ink: #000080;
-  --text: #1d1e45;
-  --muted: #545675;
-  --maroon: #800000;
-  --rule: #dcdcec;
+  --paper: #f7fbfe;
+  --ink: #004c70;
+  --text: #16252f;
+  --muted: #4a6070;
+  --accent: #00658f;
+  --rule: #d2e2ed;
+  --logo-arcs: #000080;
+  --logo-n: #800000;
   --arc: clamp(1.75rem, 6.5vw, 6rem);
   --gutter: clamp(1.25rem, 5vw, 3rem);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #0c0d2e;
-    --ink: #b0b1ff;
-    --text: #e6e6f5;
-    --muted: #a7a8c8;
-    --maroon: #ffa3a3;
-    --rule: #26285a;
+    --paper: #071a26;
+    --ink: #9bd8ff;
+    --text: #e2eef6;
+    --muted: #a2b9c8;
+    --accent: #7fcbf7;
+    --rule: #1b3c50;
+    --logo-arcs: #b0b1ff;
+    --logo-n: #ffa3a3;
   }
 }
 
@@ -58,7 +62,7 @@ body {
 }
 
 a {
-  color: var(--maroon);
+  color: var(--accent);
   text-decoration-thickness: 1px;
   text-underline-offset: 0.22em;
 }
@@ -102,11 +106,11 @@ a:hover {
 }
 
 .logo-arcs {
-  fill: var(--ink);
+  fill: var(--logo-arcs);
 }
 
 .logo-n {
-  fill: var(--maroon);
+  fill: var(--logo-n);
 }
 
 .langs {
@@ -140,7 +144,7 @@ a:hover {
 .langs button[aria-pressed="true"] {
   color: var(--ink);
   font-weight: 600;
-  text-decoration: underline 2px var(--maroon);
+  text-decoration: underline 2px var(--accent);
   text-underline-offset: 0.4em;
 }
 

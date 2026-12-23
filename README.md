@@ -9,7 +9,8 @@ Onova Tech's website: one page about the studio and its apps, served by GitHub P
   so after changing the stylesheet, update that number (`sha1sum style.css`), or visitors see the new page with the old
   style.
 - `app-ads.txt`: the AdMob sellers line, at the root of the developer website named on Google Play.
-- `img/`: the apps' launcher icons, drawn from each app's adaptive icon.
+- `img/`: the apps' launcher icons, drawn from each app's adaptive icon. Offline Translator's already has the sky blue
+  that the app itself takes later.
 - `fonts/`: Bricolage Grotesque (latin subset, variable weight), under the SIL Open Font License (`fonts/OFL.txt`).
 - The apps' privacy policies live at https://privacy.onova.tech (repository `onova-tech/privacy.onova.tech`).
 

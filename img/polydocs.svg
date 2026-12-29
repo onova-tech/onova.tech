@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="288" viewBox="18 18 72 72">
+<!-- PolyDocs' provisional launcher icon: the adaptive icon's two layers. Replace it when the app gets its final one. -->
+<rect width="108" height="108" fill="#004C70"/>
+<path fill="#9BD8FF" d="M50,30 H70 A5,5 0 0 1 75,35 V65 A5,5 0 0 1 70,70 H67 V45 L56,34 H45 A5,5 0 0 1 50,30 Z"/>
+<path fill="#FFFFFF" fill-rule="evenodd" d="M38,38 H53 V46 A3,3 0 0 0 56,49 H63 V73 A5,5 0 0 1 58,78 H38 A5,5 0 0 1 33,73 V43 A5,5 0 0 1 38,38 Z M40,55 H56 V58 H40 Z M40,62 H56 V65 H40 Z M40,69 H50 V72 H40 Z"/>
+<path fill="#FFFFFF" d="M56,38 L63,45 V46 H56 Z"/>
+</svg>
